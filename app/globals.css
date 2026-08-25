@@ -62,43 +62,43 @@
   color-scheme: dark;
 
   /* Dark base with a soft blue-charcoal cast (trans-flag leaning) */
-  --background: oklch(0.18 0.022 260);
-  --foreground: oklch(0.97 0.008 250);
-  --card: oklch(0.22 0.028 262);
-  --card-foreground: oklch(0.97 0.008 250);
-  --popover: oklch(0.2 0.026 262);
-  --popover-foreground: oklch(0.97 0.008 250);
+  --background: oklch(0.19 0.028 268);
+  --foreground: oklch(0.98 0.006 250);
+  --card: oklch(0.235 0.032 272);
+  --card-foreground: oklch(0.98 0.006 250);
+  --popover: oklch(0.215 0.03 272);
+  --popover-foreground: oklch(0.98 0.006 250);
 
-  /* Primary = soft trans baby blue */
-  --primary: oklch(0.83 0.09 232);
-  --primary-foreground: oklch(0.2 0.03 262);
+  /* Primary = vivid trans baby blue (#5BCEFA family) */
+  --primary: oklch(0.82 0.13 231);
+  --primary-foreground: oklch(0.18 0.03 262);
 
-  /* Secondary = soft trans pink */
-  --secondary: oklch(0.85 0.08 350);
-  --secondary-foreground: oklch(0.2 0.03 340);
+  /* Secondary = vivid trans pink (#F5A9B8 family) */
+  --secondary: oklch(0.82 0.12 352);
+  --secondary-foreground: oklch(0.2 0.04 350);
 
   --muted: oklch(0.27 0.026 262);
-  --muted-foreground: oklch(0.76 0.025 250);
+  --muted-foreground: oklch(0.79 0.02 250);
 
-  /* Accent = airy white-lilac */
-  --accent: oklch(0.9 0.04 300);
+  /* Accent = bright airy white */
+  --accent: oklch(0.97 0.012 320);
   --accent-foreground: oklch(0.2 0.03 262);
 
   --destructive: oklch(0.7 0.18 15);
 
-  --border: oklch(0.88 0.04 300 / 15%);
-  --input: oklch(0.88 0.04 300 / 18%);
-  --ring: oklch(0.83 0.09 232);
+  --border: oklch(0.9 0.03 320 / 16%);
+  --input: oklch(0.9 0.03 320 / 20%);
+  --ring: oklch(0.82 0.13 231);
 
   /* Named pastel tokens for note color-coding */
-  --pastel-pink: oklch(0.85 0.08 350);
-  --pastel-blue: oklch(0.83 0.09 232);
-  --pastel-lilac: oklch(0.82 0.08 300);
+  --pastel-pink: oklch(0.82 0.12 352);
+  --pastel-blue: oklch(0.82 0.13 231);
+  --pastel-lilac: oklch(0.83 0.09 300);
   --pastel-mint: oklch(0.86 0.09 165);
 
-  --chart-1: oklch(0.83 0.09 232);
-  --chart-2: oklch(0.85 0.08 350);
-  --chart-3: oklch(0.9 0.04 300);
+  --chart-1: oklch(0.82 0.13 231);
+  --chart-2: oklch(0.82 0.12 352);
+  --chart-3: oklch(0.97 0.012 320);
   --chart-4: oklch(0.86 0.09 165);
   --chart-5: oklch(0.83 0.11 60);
 
